@@ -1,0 +1,10 @@
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\bin\Debug\MatrixCalculation.exe.config
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\bin\Debug\MatrixCalculation.exe
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\bin\Debug\MatrixCalculation.pdb
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\obj\Debug\MatrixCalculation.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\obj\Debug\MatrixCalculation.Form1.resources
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\obj\Debug\MatrixCalculation.Properties.Resources.resources
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\obj\Debug\MatrixCalculation.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\obj\Debug\MatrixCalculation.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\obj\Debug\MatrixCalculation.exe
+C:\Users\hp\Desktop\MatrixCalculation\MatrixCalculation\obj\Debug\MatrixCalculation.pdb

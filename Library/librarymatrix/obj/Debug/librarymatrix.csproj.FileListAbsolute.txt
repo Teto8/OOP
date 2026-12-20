@@ -1,0 +1,11 @@
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\bin\Debug\librarymatrix.exe.config
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\bin\Debug\librarymatrix.exe
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\bin\Debug\librarymatrix.pdb
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.Form1.resources
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.frmLb.resources
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.Properties.Resources.resources
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.exe
+C:\Users\hp\Desktop\librarymatrix\librarymatrix\obj\Debug\librarymatrix.pdb
