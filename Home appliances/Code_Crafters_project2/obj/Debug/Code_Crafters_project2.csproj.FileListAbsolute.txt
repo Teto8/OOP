@@ -1,0 +1,12 @@
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\bin\Debug\Code_Crafters_project2.exe.config
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\bin\Debug\Code_Crafters_project2.exe
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\bin\Debug\Code_Crafters_project2.pdb
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.Form1.resources
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.Form2.resources
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.Form3.resources
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.Properties.Resources.resources
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.exe
+C:\Users\hp\Desktop\Code_Crafters_project2\Code_Crafters_project2\obj\Debug\Code_Crafters_project2.pdb

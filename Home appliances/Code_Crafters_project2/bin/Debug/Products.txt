@@ -1,0 +1,15 @@
+Stove;shcuwh7;wecfe33;met;42300;3;True;False
+TV;erkfknfe784;wdnn3;LG;54900;65;33;False
+Fridge;efvwfv3;tby8;icesteam;6544;65;89;0
+TV;kjkn;nkfry6;kkmk;32000;80;59;True
+Fridge;jhecegc72;cby2;icesteam;7288;34;466;6
+Stove;egrhh;erht;gew;4356;1;False;True
+TV;wevrw;btrb;trbbr;234;33;87;False
+Fridge;5y53;tnj;jny;443;65;43;2
+TV;sghehrfe;wgwrg;erge;68584;24;45;True
+Stove;dgerv;vawervb;btrnb;65432333;5;True;True
+Fridge;bhblh;m nhbh;chgjnm;68484;788;767;545
+Fridge;guftydd;gvgh;vghc;4547;656;678;9
+TV;kshfwerj;ebjhbjh;jbejb;1243.554;347;4;False
+Fridge;hgweg;hbvjb;vvh;75.4;45;656456;46
+Fridge;aefrge45;gcz3;awgfe;43455;45;55;66
