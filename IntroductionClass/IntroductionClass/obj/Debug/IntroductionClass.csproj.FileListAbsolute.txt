@@ -1,0 +1,7 @@
+C:\Users\hp\Desktop\IntroductionClass\IntroductionClass\bin\Debug\IntroductionClass.exe.config
+C:\Users\hp\Desktop\IntroductionClass\IntroductionClass\bin\Debug\IntroductionClass.exe
+C:\Users\hp\Desktop\IntroductionClass\IntroductionClass\bin\Debug\IntroductionClass.pdb
+C:\Users\hp\Desktop\IntroductionClass\IntroductionClass\obj\Debug\IntroductionClass.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\IntroductionClass\IntroductionClass\obj\Debug\IntroductionClass.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\IntroductionClass\IntroductionClass\obj\Debug\IntroductionClass.exe
+C:\Users\hp\Desktop\IntroductionClass\IntroductionClass\obj\Debug\IntroductionClass.pdb

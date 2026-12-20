@@ -1,0 +1,10 @@
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\bin\Debug\randomcodegenerator.exe.config
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\bin\Debug\randomcodegenerator.exe
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\bin\Debug\randomcodegenerator.pdb
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\obj\Debug\randomcodegenerator.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\obj\Debug\randomcodegenerator.Form1.resources
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\obj\Debug\randomcodegenerator.Properties.Resources.resources
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\obj\Debug\randomcodegenerator.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\obj\Debug\randomcodegenerator.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\obj\Debug\randomcodegenerator.exe
+C:\Users\hp\Desktop\randomcodegenerator\randomcodegenerator\obj\Debug\randomcodegenerator.pdb

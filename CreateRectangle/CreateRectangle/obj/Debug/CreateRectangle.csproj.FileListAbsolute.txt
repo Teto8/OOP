@@ -1,0 +1,10 @@
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\bin\Debug\CreateRectangle.exe.config
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\bin\Debug\CreateRectangle.exe
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\bin\Debug\CreateRectangle.pdb
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\obj\Debug\CreateRectangle.csproj.AssemblyReference.cache
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\obj\Debug\CreateRectangle.Form1.resources
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\obj\Debug\CreateRectangle.Properties.Resources.resources
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\obj\Debug\CreateRectangle.csproj.GenerateResource.cache
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\obj\Debug\CreateRectangle.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\obj\Debug\CreateRectangle.exe
+C:\Users\hp\Desktop\CreateRectangle\CreateRectangle\obj\Debug\CreateRectangle.pdb
